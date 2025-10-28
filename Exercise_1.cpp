@@ -30,4 +30,5 @@ void main() {
 	int n, A[50];
 	input(n, A);
 	myfind(A, n);
+	cout << "skibidi toilet";
 }
